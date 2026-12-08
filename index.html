@@ -22,7 +22,7 @@
         <li><a href="#products">Products</a></li>
         <li><a href="#lab">Ink lab</a></li>
         <li><a href="#clients">Clients</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a class="nav-cta" href="#contact">Get a quote</a></li>
       </ul>
     </nav>
   </div>
@@ -32,18 +32,31 @@
 
   <!-- HERO -->
   <div class="hero">
-    <div class="wrap">
-      <h1>Every pack deserves a clear code.</h1>
-      <p>Batch coding printers, inks, spares and service for factories across North India. Watch one print below.</p>
-      <a class="btn" href="#contact">Get a quote</a>
-      <a class="btn line" href="#lab">Try the ink lab</a>
-    </div>
-    <div class="belt">
-      <div class="pack">
-        <b>Printed live by a Best Jet coder</b>
-        <canvas id="heroCv" aria-label="Animated batch code being printed"></canvas>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> Coding solutions for modern factories</p>
+        <h1>Every pack deserves a <em>clear code.</em></h1>
+        <p class="hero-lead">Printers, inks, spares and trusted on-site support for factories across North India.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#contact">Get a quote <span aria-hidden="true">→</span></a>
+          <a class="btn line" href="#lab">Try the ink lab</a>
+        </div>
+        <div class="hero-proof">
+          <div><strong>184+</strong><span>factory customers</span></div>
+          <div><strong>501</strong><span>machines in AMC</span></div>
+          <div><strong>North India</strong><span>service network</span></div>
+        </div>
       </div>
-      <div class="rollers" aria-hidden="true"></div>
+      <div class="belt">
+        <div class="belt-spark spark-one">FAST<br><b>PRINT</b></div>
+        <div class="belt-spark spark-two">MAKE<br><b>IN INDIA</b></div>
+        <div class="pack">
+          <b>Live print demo</b>
+          <canvas id="heroCv" aria-label="Animated batch code being printed"></canvas>
+          <div class="pack-label"><span>BEST JET</span><span>CIJ CODER</span></div>
+        </div>
+        <div class="rollers" aria-hidden="true"></div>
+      </div>
     </div>
   </div>
 
@@ -53,7 +66,8 @@
   <!-- ABOUT -->
   <section id="about">
     <div class="wrap about">
-      <div>
+      <div class="about-copy">
+        <p class="section-kicker">About us</p>
         <h2>We are passionate about batch coding</h2>
         <p>Best Inks & Solutions is based in Gurugram, Haryana. We are the official North India distributor of AZTEC, makers of the Best Jet small character inkjet printer.</p>
         <p>We start with your product, your line speed and the surface you print on. Then we match the printer and the ink, and keep a certified service engineer close to your plant. Proud to be part of the Make in India team.</p>
@@ -70,6 +84,7 @@
   <!-- PRODUCTS -->
   <section id="products" style="padding-top:0">
     <div class="wrap">
+      <p class="section-kicker">Complete coding partner</p>
       <h2>What we supply</h2>
       <div class="bento">
         <article class="card dark"><div class="ph"><img src="images/best-jet-cij.jpg" alt="Best Jet continuous inkjet printer" loading="lazy"></div><h3>Best Jet CIJ printer</h3><p>The best choice for production-oriented companies. High speed, high accuracy, low cost of ownership, and it keeps running in tough factory conditions.</p></article>
@@ -85,6 +100,7 @@
   <!-- INK LAB -->
   <section id="lab" class="lab">
     <div class="wrap">
+      <p class="section-kicker light">Interactive demo</p>
       <h2>The ink lab</h2>
       <p class="lead">Type your code, pick an ink and press print. We have black, coloured and white inks, so white works on dark packs too.</p>
       <div class="labgrid">
@@ -111,6 +127,7 @@
   <section id="save">
     <div class="wrap save">
       <div>
+        <p class="section-kicker">Cost calculator</p>
         <h2>What could you save on ink?</h2>
         <p style="color:var(--muted)">Slide to your monthly ink and solvent spend.</p>
         <label for="spend">Monthly spend: <span id="spendOut"></span></label>
@@ -127,6 +144,7 @@
   <!-- WHY -->
   <section class="why" style="padding-top:0">
     <div class="wrap">
+      <p class="section-kicker">Built for production</p>
       <h2>Why factories choose Best Jet</h2>
       <ul>
         <li><h3>Sharp print</h3><p>Accurate, readable codes at high speed, even in tough and varied environments.</p></li>
@@ -141,7 +159,7 @@
 
   <!-- CLIENTS -->
   <section id="clients" class="clients">
-    <div class="wrap"><h2>Trusted by food and auto makers</h2></div>
+    <div class="wrap"><p class="section-kicker">Our customers</p><h2>Trusted by food and auto makers</h2></div>
     <div class="tick" aria-hidden="true"><div class="track"><span>RSPL Group</span><span>MDH</span><span>Haldiram</span><span>Johnson & Johnson</span><span>Om Sweets</span><span>Namaste India</span><span>Tropical Agro</span><span>Savour India</span><span>Quick Eats</span><span>Tirupati Food</span><span>Wah India Spices</span><span>Harish Bakers</span><span>Perfect Bread</span></div></div>
     <div class="tick" aria-hidden="true"><div class="track rev"><span>Bundy</span><span>Equalite</span><span>UFI Filters</span><span>Stanvac-Superon Group</span><span>McCoy's Auto</span><span>Indochem</span><span>Napino Auto & Electronics</span><span>Arrowhead Filters</span></div></div>
     <div class="wrap"><p class="sr" style="margin-top:1.2rem;font-size:.95rem">FMCG: RSPL Group, MDH, Haldiram, Johnson & Johnson, Om Sweets and more. Automotive: Bundy, Equalite, UFI Filters, Stanvac-Superon, McCoy's Auto and more.</p></div>
@@ -151,6 +169,7 @@
   <section id="contact">
     <div class="wrap contact">
       <div>
+        <p class="section-kicker">Get in touch</p>
         <h2>Talk to Praveen Arora</h2>
         <a class="phone" href="tel:+919818429957">+91 98184 29957</a>
         <address>
